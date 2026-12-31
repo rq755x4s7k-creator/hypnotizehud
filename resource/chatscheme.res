@@ -193,7 +193,7 @@
 
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -201,7 +201,7 @@
 			}
 			"2"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -209,7 +209,7 @@
 			}
 			"3"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -218,7 +218,7 @@
 			}
 			"4"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -227,7 +227,7 @@
 			}
 			"5"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"0"
 				"range"										"0x0000 0x017F"
@@ -801,7 +801,7 @@
 		"3"
 		{
 			"font" "resource/scheme/fonts/product.ttf"
-			"name" "Product Sans"
+			"name" "Comic Mono"
 		}
 		"4"
 		{

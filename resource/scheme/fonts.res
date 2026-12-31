@@ -12,7 +12,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 			}
@@ -21,7 +21,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"antialias"									"1"
 			}
@@ -30,7 +30,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"antialias"									"1"
 			}
@@ -39,7 +39,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"antialias"									"1"
 			}
@@ -48,7 +48,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"antialias"									"1"
 			}
@@ -57,7 +57,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"antialias"									"1"
 			}
@@ -66,7 +66,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"antialias"									"1"
 			}
@@ -75,7 +75,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"antialias"									"1"
 			}
@@ -84,7 +84,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"antialias"									"1"
 			}
@@ -93,7 +93,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"40"
 				"antialias"									"1"
 			}
@@ -103,7 +103,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"blur"										"1"
@@ -113,7 +113,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"antialias"									"1"
 				"blur"										"1"
@@ -123,7 +123,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"antialias"									"1"
 				"blur"										"1"
@@ -133,7 +133,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"antialias"									"1"
 				"blur"										"1"
@@ -143,7 +143,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"antialias"									"1"
 				"blur"										"1"
@@ -153,7 +153,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"antialias"									"1"
 				"blur"										"1"
@@ -163,7 +163,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"antialias"									"1"
 				"blur"										"1"
@@ -173,7 +173,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"antialias"									"1"
 				"blur"										"1"
@@ -183,7 +183,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"antialias"									"1"
 				"blur"										"2"
@@ -193,7 +193,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"40"
 				"antialias"									"1"
 				"blur"										"2"
@@ -204,7 +204,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -214,7 +214,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -224,7 +224,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -234,7 +234,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"28"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -245,7 +245,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"antialias"									"1"
 				"outline"									"1"
@@ -255,7 +255,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"antialias"									"1"
 				"outline"									"1"
@@ -265,7 +265,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik SemiBold"
+				"name"										"Comic Mono"
 				"tall"										"28"
 				"antialias"									"1"
 				"outline"									"1"
@@ -276,7 +276,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"antialias"									"1"
 			}
@@ -285,7 +285,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"antialias"									"1"
 			}
@@ -294,7 +294,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"antialias"									"1"
 			}
@@ -303,7 +303,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"antialias"									"1"
 			}
@@ -312,7 +312,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"antialias"									"1"
 			}
@@ -321,7 +321,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 			}
@@ -330,7 +330,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"antialias"									"1"
 			}
@@ -339,7 +339,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"antialias"									"1"
 			}
@@ -348,7 +348,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"antialias"									"1"
 			}
@@ -357,7 +357,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"antialias"									"1"
 			}
@@ -366,7 +366,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"antialias"									"1"
 			}
@@ -375,7 +375,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"antialias"									"1"
 			}
@@ -384,7 +384,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"antialias"									"1"
 			}
@@ -393,7 +393,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"28"
 				"antialias"									"1"
 			}
@@ -402,7 +402,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"antialias"									"1"
 			}
@@ -411,7 +411,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"36"
 				"antialias"									"1"
 			}
@@ -420,7 +420,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"40"
 				"antialias"									"1"
 			}
@@ -429,7 +429,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"44"
 				"antialias"									"1"
 			}
@@ -439,7 +439,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"antialias"									"1"
 				"blur"										"1"
@@ -449,7 +449,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"antialias"									"1"
 				"blur"										"1"
@@ -459,7 +459,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"antialias"									"1"
 				"blur"										"1"
@@ -469,7 +469,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"blur"										"1"
@@ -479,7 +479,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"antialias"									"1"
 				"blur"										"1"
@@ -489,7 +489,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"antialias"									"1"
 				"blur"										"1"
@@ -499,7 +499,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"antialias"									"1"
 				"blur"										"1"
@@ -509,7 +509,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"antialias"									"1"
 				"blur"										"2"
@@ -519,7 +519,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"antialias"									"1"
 				"blur"										"2"
@@ -529,7 +529,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"antialias"									"1"
 				"blur"										"2"
@@ -539,7 +539,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"36"
 				"antialias"									"1"
 				"blur"										"2"
@@ -549,7 +549,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"40"
 				"antialias"									"1"
 				"blur"										"2"
@@ -561,7 +561,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -571,7 +571,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -582,7 +582,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Numbers"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"antialias"									"1"
 			}
@@ -591,7 +591,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Numbers"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"antialias"									"1"
 			}
@@ -610,21 +610,21 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"range"										"0x0000 0x017F"
 				"yres"										"480 599"
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"range"										"0x0000 0x017F"
 				"yres"										"600 767"
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"range"										"0x0000 0x017F"
 				"yres"										"768 1023"
@@ -632,7 +632,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"23"
 				"range"										"0x0000 0x017F"
 				"yres"										"1024 1199"
@@ -640,14 +640,14 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"range"										"0x0000 0x017F"
 				"antialias"									"1"
 			}
 			"6"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"range"										"0x0000 0x00FF"
 			}
@@ -662,7 +662,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"antialias"									"1"
 				"underline"									"1"
@@ -673,21 +673,21 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"range"										"0x0000 0x017F"
 				"yres"										"480 599"
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"range"										"0x0000 0x017F"
 				"yres"										"600 767"
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"range"										"0x0000 0x017F"
 				"yres"										"768 1023"
@@ -695,7 +695,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"range"										"0x0000 0x017F"
 				"yres"										"1024 1199"
@@ -703,7 +703,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"range"										"0x0000 0x017F"
 				"antialias"									"1"
@@ -759,7 +759,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"range"										"0x0000 0x017F"
 				"yres"										"480 599"
@@ -767,7 +767,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"21"
 				"range"										"0x0000 0x017F"
 				"yres"										"600 767"
@@ -775,7 +775,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"range"										"0x0000 0x017F"
 				"yres"										"768 1023"
@@ -783,7 +783,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"28"
 				"range"										"0x0000 0x017F"
 				"yres"										"1024 1199"
@@ -791,14 +791,14 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"range"										"0x0000 0x017F"
 				"antialias"									"1"
 			}
 			"6"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"range"										"0x0000 0x00FF"
 				"antialias"									"1"
@@ -816,8 +816,8 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"	[!$OSX]
-				"name"										"Rubik Medium"	[$OSX]
+				"name"										"Comic Mono"	[!$OSX]
+				"name"										"Comic Mono"	[$OSX]
 				"tall"										"18"
 				"antialias"									"1"
 				"additive"									"1"
@@ -837,28 +837,28 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"yres"										"480 599"
 				"antialias"									"1"
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"yres"										"600 767"
 				"antialias"									"1"
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"yres"										"768 1023"
 				"antialias"									"1"
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"yres"										"1024 1199"
 				"antialias"									"1"
@@ -874,7 +874,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"500"
 				"antialias"									"1"
@@ -882,7 +882,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"32"
 				"weight"									"500"
 				"antialias"									"1"
@@ -890,7 +890,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"44"
 				"weight"									"500"
 				"antialias"									"1"
@@ -898,7 +898,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"48"
 				"weight"									"500"
 				"antialias"									"1"
@@ -906,7 +906,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"500"
 				"antialias"									"1"
@@ -916,7 +916,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"44"
 				"antialias"									"1"
 			}
@@ -926,7 +926,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"35"
 				"weight"									"500"
 				"antialias"									"1"
@@ -937,7 +937,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"36"
 				"weight"									"500"
 				"antialias"									"1"
@@ -947,7 +947,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"weight"									"500"
 				"antialias"									"1"
@@ -957,7 +957,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"weight"									"500"
 				"antialias"									"1"
@@ -967,7 +967,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"500"
 				"antialias"									"1"
@@ -977,7 +977,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"500"
 				"yres"										"1 1199"
@@ -985,7 +985,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"antialias"									"1"
 			}
@@ -994,7 +994,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1004,7 +1004,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1014,7 +1014,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1024,7 +1024,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1034,7 +1034,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1044,7 +1044,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1054,7 +1054,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1064,7 +1064,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1075,7 +1075,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1085,7 +1085,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1096,7 +1096,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1106,7 +1106,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"4"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1116,7 +1116,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1126,7 +1126,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1136,7 +1136,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"antialias"									"1"
 			}
@@ -1145,7 +1145,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"antialias"									"1"
 			}
@@ -1163,7 +1163,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1173,7 +1173,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1243,7 +1243,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1253,7 +1253,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1263,7 +1263,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1273,7 +1273,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1283,7 +1283,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1293,7 +1293,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1303,7 +1303,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"weight"									"700"
 				"antialias"									"1"
@@ -1313,7 +1313,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"weight"									"700"
 				"antialias"									"1"
@@ -1323,7 +1323,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"900"
 				"antialias"									"1"
@@ -1332,7 +1332,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"21"
 				"weight"									"900"
 				"antialias"									"1"
@@ -1341,7 +1341,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"1000"
 				"antialias"									"1"
@@ -1403,7 +1403,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"28"
 				"additive"									"1"
 				"antialias"									"1"
@@ -1413,7 +1413,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -1423,7 +1423,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -1433,7 +1433,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -1443,7 +1443,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -1453,7 +1453,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"dropshadow"								"1"
@@ -1484,7 +1484,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"antialias"									"1"
 				"weight"									"500"
@@ -1494,7 +1494,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"antialias"									"1"
 				"weight"									"500"
@@ -1504,7 +1504,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"antialias"									"1"
 				"weight"									"500"
@@ -1515,7 +1515,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"weight"									"800"
 				"antialias"									"1"
@@ -1526,7 +1526,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"28"
 				"antialias"									"1"
 				"custom"									"1"	[$OSX]
@@ -1537,7 +1537,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"40"
 				"antialias"									"1"
 				"custom"									"1"	[$OSX]
@@ -1548,7 +1548,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"antialias"									"1"
 				"custom"									"1"	[$OSX]
@@ -1559,7 +1559,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"	[!$OSX]
 				"tall"										"15"	[$OSX]
 				"antialias"									"1"
@@ -1581,7 +1581,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1591,7 +1591,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1601,7 +1601,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -1612,7 +1612,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -1623,7 +1623,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -1634,7 +1634,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -1645,7 +1645,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -1656,7 +1656,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"34"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -1668,7 +1668,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"36"
 				"weight"									"500"
 				"antialias"									"1"
@@ -1678,7 +1678,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"52"
 				"range"										"0x0000 0x00FF"
 				"weight"									"400"
@@ -1687,7 +1687,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"72"
 				"range"										"0x0000 0x00FF"
 				"weight"									"400"
@@ -1696,7 +1696,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"100"
 				"range"										"0x0000 0x00FF"
 				"weight"									"400"
@@ -1705,7 +1705,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"140"
 				"range"										"0x0000 0x00FF"
 				"weight"									"400"
@@ -1714,7 +1714,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"180"
 				"range"										"0x0000 0x00FF"
 				"weight"									"400"
@@ -1726,7 +1726,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"36"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -1737,7 +1737,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1747,7 +1747,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1757,7 +1757,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1767,7 +1767,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1777,7 +1777,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1788,7 +1788,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1799,35 +1799,35 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"700"
 				"yres"										"480 599"
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"weight"									"700"
 				"yres"										"600 767"
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"700"
 				"yres"										"768 1023"
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"weight"									"700"
 				"yres"										"1024 1199"
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"700"
 				"yres"										"1200 10000"
@@ -1837,7 +1837,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"700"
 				"yres"										"480 599"
@@ -1845,7 +1845,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"weight"									"700"
 				"yres"										"600 767"
@@ -1853,7 +1853,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"700"
 				"yres"										"768 1023"
@@ -1861,7 +1861,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"weight"									"700"
 				"yres"										"1024 1199"
@@ -1869,7 +1869,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"700"
 				"yres"										"1200 10000"
@@ -1880,7 +1880,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"700"
 				"yres"										"480 599"
@@ -1888,7 +1888,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"700"
 				"yres"										"600 767"
@@ -1896,7 +1896,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"weight"									"700"
 				"yres"										"768 1023"
@@ -1904,7 +1904,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"700"
 				"yres"										"1024 1199"
@@ -1912,7 +1912,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"weight"									"700"
 				"yres"										"1200 10000"
@@ -1936,7 +1936,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"range"										"0x0000 0x00FF"
 				"weight"									"300"
@@ -1947,7 +1947,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"500"
 				"range"										"0x0000 0x017F"
@@ -1959,7 +1959,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"500"
 				"range"										"0x0000 0x017F"
@@ -1972,7 +1972,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"additive"									"1"
 				"antialias"									"1"
@@ -1982,7 +1982,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"weight"									"400"
 				"antialias"									"1"
@@ -1993,7 +1993,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"	[!$OSX]
 				"tall"										"9"		[$OSX]
 				"weight"									"800"
@@ -2005,7 +2005,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"36"
 				"weight"									"500"
 			}
@@ -2014,7 +2014,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"weight"									"500"
 			}
@@ -2023,7 +2023,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"28"
 				"weight"									"500"
 			}
@@ -2050,7 +2050,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"weight"									"500"
 			}
@@ -2059,7 +2059,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 			}
@@ -2068,7 +2068,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"weight"									"900"
 			}
@@ -2077,7 +2077,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"900"
 			}
@@ -2086,7 +2086,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"weight"									"900"
 			}
@@ -2096,7 +2096,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"36"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2106,7 +2106,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"600"
 				"antialias"									"1"
@@ -2116,7 +2116,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2136,7 +2136,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"600"
 				"antialias"									"1"
@@ -2146,7 +2146,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2156,7 +2156,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2168,7 +2168,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"range"										"0x0000 0x017F"
 				"yres"										"480 599"
@@ -2176,7 +2176,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"600 1199"
@@ -2184,7 +2184,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"range"										"0x0000 0x017F"
 				"yres"										"1200 6000"
@@ -2196,7 +2196,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2206,7 +2206,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2216,7 +2216,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2226,7 +2226,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2236,7 +2236,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2246,7 +2246,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"antialias"									"1"
 				"weight"									"500"
@@ -2256,7 +2256,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2266,7 +2266,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2276,7 +2276,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2287,7 +2287,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2297,7 +2297,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"weight"									"500"
 				"blur"										"3"
@@ -2309,7 +2309,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"additive"									"1"
 				"antialias"									"1"
@@ -2319,7 +2319,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"additive"									"1"
 				"antialias"									"1"
@@ -2329,7 +2329,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"antialias"									"1"
 			}
@@ -2338,7 +2338,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"blur"										"3"
 				"additive"									"1"
@@ -2349,7 +2349,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"antialias"									"1"
 			}
@@ -2359,7 +2359,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"400"
 				"yres"										"480 599"
@@ -2367,7 +2367,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"400"
 				"yres"										"600 1023"
@@ -2375,7 +2375,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"400"
 				"yres"										"1024 6000"
@@ -2387,7 +2387,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"800"
 				"yres"										"480 599"
@@ -2395,7 +2395,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"800"
 				"yres"										"600 1023"
@@ -2403,7 +2403,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"800"
 				"yres"										"1024 6000"
@@ -2415,7 +2415,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2426,7 +2426,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"antialias"									"1"
 				"custom"									"1"	[$OSX]
@@ -2438,7 +2438,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"400"
 				"yres"										"480 599"
@@ -2446,7 +2446,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"400"
 				"yres"										"600 1023"
@@ -2454,7 +2454,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"weight"									"400"
 				"yres"										"1024 6000"
@@ -2466,7 +2466,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"400"
 				"yres"										"480 599"
@@ -2475,7 +2475,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"400"
 				"yres"										"600 1023"
@@ -2484,7 +2484,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"weight"									"400"
 				"yres"										"1024 6000"
@@ -2497,7 +2497,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"800"
 				"yres"										"480 599"
@@ -2505,7 +2505,7 @@
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"800"
 				"yres"										"600 1023"
@@ -2513,7 +2513,7 @@
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"800"
 				"yres"										"1024 6000"
@@ -2525,7 +2525,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2536,7 +2536,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2547,7 +2547,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2558,7 +2558,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2568,7 +2568,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"antialias"									"1"
 			}
@@ -2578,7 +2578,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"8"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2601,21 +2601,21 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"480 599"
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"600 767"
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"768 1023"
@@ -2623,7 +2623,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"range"										"0x0000 0x017F"
 				"yres"										"1024 1199"
@@ -2631,7 +2631,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"16"
 				"range"										"0x0000 0x017F"
 				"yres"										"1200 6000"
@@ -2642,7 +2642,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2652,21 +2652,21 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"range"										"0x0000 0x017F"
 				"yres"										"480 599"
 			}
 			"2"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"13"
 				"range"										"0x0000 0x017F"
 				"yres"										"600 767"
 			}
 			"3"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"range"										"0x0000 0x017F"
 				"yres"										"768 1023"
@@ -2674,7 +2674,7 @@
 			}
 			"4"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"20"
 				"range"										"0x0000 0x017F"
 				"yres"										"1024 1199"
@@ -2682,7 +2682,7 @@
 			}
 			"5"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"22"
 				"range"										"0x0000 0x017F"
 				"yres"										"1200 6000"
@@ -2699,7 +2699,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2709,7 +2709,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2719,7 +2719,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2729,7 +2729,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2739,7 +2739,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2750,7 +2750,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2760,7 +2760,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"24"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2771,7 +2771,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"15"
 				"weight"									"500"
 				"range"										"0x0000 0x007F"
@@ -2783,7 +2783,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"9"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2794,7 +2794,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2805,7 +2805,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"11"
 				"weight"									"500"
 				"blur"										"3"
@@ -2818,7 +2818,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"12"
 				"weight"									"500"
 				"antialias"									"1"
@@ -2830,7 +2830,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"blur"										"3"
 				"additive"									"1"
@@ -2842,7 +2842,7 @@
 		{
 			"1"
 			{
-				"name"										"Product Sans"
+				"name"										"Comic Mono"
 				"tall"										"7"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2853,7 +2853,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"10"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2864,7 +2864,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"14"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2875,7 +2875,7 @@
 		{
 			"1"
 			{
-				"name"										"Rubik Medium"
+				"name"										"Comic Mono"
 				"tall"										"30"
 				"weight"									"400"
 				"antialias"									"1"
@@ -2887,23 +2887,23 @@
 	{
 		"20"
 		{
-			"font"		"resource/scheme/fonts/rubik_medium.otf"
-			"name"		"Rubik Medium"
+			"font"		"resource/scheme/fonts/comicmono.ttf"
+			"name"		"Comic Mono"
 		}
 		"21"
 		{
-			"font"		"resource/scheme/fonts/rubik_numbers.otf"
-			"name"		"Rubik Numbers"
+			"font"		"resource/scheme/fonts/comicmono_bold.ttf"
+			"name"		"Comic Mono"
 		}
 		"22"
 		{
-			"font"		"resource/scheme/fonts/rubik_semibold.otf"
-			"name"		"Rubik SemiBold"
+			"font"		"resource/scheme/fonts/comicmono.ttf"
+			"name"		"Comic Mono"
 		}
 		"23"
 		{
-			"font"		"resource/scheme/fonts/product.ttf"
-			"name"		"Product Sans"
+			"font"		"resource/scheme/fonts/comicmono.ttf"
+			"name"		"Comic Mono"
 		}
 	}
 }

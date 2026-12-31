@@ -305,7 +305,7 @@
 		{
 			"1"
 			{
-				"name"										"TF2 Build"
+				"name"										"Comic Mono"
 				"tall"										"18"
 				"weight"									"500"
 				"additive"									"0"
@@ -317,7 +317,7 @@
 		{
 			"1"
 			{
-				"name"										"TF2 Build"
+				"name"										"Comic Mono"
 				"tall"										"35"
 				"tall_lodef"								"40"
 				"weight"									"500"
@@ -426,7 +426,7 @@
 		"9"
 		{
 			"font"		"resource/TF2Build.ttf"
-			"name"		"TF2 Build"
+			"name"		"Comic Mono"
 
 			"russian"
 			{
